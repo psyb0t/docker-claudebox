@@ -4,6 +4,10 @@ All notable changes to **claudebox** (formerly `docker-claude-code`).
 
 Format roughly follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [v2.8.11], 2026-12-18: update Claude Code to 2.1.353
+
+- Both image variants install Claude Code 2.1.353 on first start. To update an existing container, run `claudebox --update` or recreate the container with the new image.
+
 ## [v2.8.10], 2026-11-27: limit the agent skill to using a running claudebox
 
 - The agent skill now covers only using a claudebox that is already installed and running: the `claudebox` command, the HTTP, OpenAI-compatible and MCP endpoints, Telegram and cron. Installer steps, wrapper internals and server setup are out of the skill and stay in the [documentation](https://psyb0t.github.io/docker-claudebox/) and the README. `references/setup.md` is removed.
