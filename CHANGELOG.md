@@ -4,6 +4,13 @@ All notable changes to **claudebox** (formerly `docker-claude-code`).
 
 Format roughly follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [v2.8.12], 2026-12-31: build on aicodebox v0.19.0
+
+- Builds on aicodebox v0.19.0, pinned by tag and digest.
+- Fixes a workspace that stayed busy until a restart and answered every request with `409 workspace busy, retry later`. A streamed OpenAI request whose client disconnected before the response started kept the workspace lock. The lock is now released whenever the response ends.
+- **Behavior change:** a run whose caller sets no timeout now stops after two hours with exit code 124, in every mode. It used to wait for Claude Code to exit. Set `AICODEBOX_RUN_TIMEOUT_SECONDS` to change the limit, or `0` for none. API mode refuses to start when the value is not a non-negative whole number of seconds.
+- `AICODEBOX_LOG_AGENT_OUTPUT=1` logs Claude Code's full text, stdout and stderr at WARNING for each schema attempt whose output did not parse as JSON. It is off by default because the output can contain anything the agent read or wrote.
+
 ## [v2.8.11], 2026-12-18: update Claude Code to 2.1.353
 
 - Both image variants install Claude Code 2.1.353 on first start. To update an existing container, run `claudebox --update` or recreate the container with the new image.

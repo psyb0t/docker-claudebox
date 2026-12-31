@@ -13,7 +13,7 @@ exclude-newer = "2026-10-12T00:00:00Z"
 
 [[package]]
 name = "aicodebox"
-version = "0.18.4"
+version = "0.19.0"
 source = { editable = "../../docker-aicodebox" }
 dependencies = [
     { name = "croniter" },
@@ -182,7 +182,7 @@ wheels = [
 
 [[package]]
 name = "claudebox"
-version = "2.8.11"
+version = "2.8.12"
 source = { editable = "." }
 
 [package.dev-dependencies]

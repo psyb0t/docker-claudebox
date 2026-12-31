@@ -8,7 +8,7 @@ source "$REPO/tests/test-common.sh"
 trap 'log ERROR "installation output check failed at line $LINENO"' ERR
 readonly LOG_FILE="${LOG_FILE:-/tmp/claudebox-install-output.log}"
 exec > >(tee -a "$LOG_FILE") 2>&1
-readonly BASE_IMAGE="${BASE_IMAGE:-psyb0t/aicodebox:v0.18.4@sha256:4962442c598356a0e570ea16d6ab22af83a5c4fb874165665010b83b256b00e9}"
+readonly BASE_IMAGE="${BASE_IMAGE:-psyb0t/aicodebox:v0.19.0@sha256:49730df3d6b50a67105dace2a0defb6bf4fa8557212589bbf369b2ed33f38580}"
 readonly PREFIX="claudebox-install-output-$$"
 # Pull up front: on a cold host `docker run` prints pull progress to stderr,
 # which the cases below would count as installer noise.

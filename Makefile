@@ -7,8 +7,8 @@ TAG        := v$(VERSION)
 # Default to the published aicodebox base (keep in sync with the
 # ARG default in Dockerfile). Override with `make build BASE_IMAGE=...` to point
 # at a locally-built base image.
-BASE_IMAGE ?= psyb0t/aicodebox:v0.18.4@sha256:4962442c598356a0e570ea16d6ab22af83a5c4fb874165665010b83b256b00e9
-FULL_BASE_IMAGE ?= psyb0t/aicodebox:v0.18.4-full@sha256:dcacf5779530eaf346979e50cb134ab5f6be56bba1654cc334f158f37b7d884d
+BASE_IMAGE ?= psyb0t/aicodebox:v0.19.0@sha256:49730df3d6b50a67105dace2a0defb6bf4fa8557212589bbf369b2ed33f38580
+FULL_BASE_IMAGE ?= psyb0t/aicodebox:v0.19.0-full@sha256:21963bfb2656386443c0ed12f5b14ec279d9f939552b666e7ad071df5de1eeea
 CLAUDE_VERSION ?= 2.1.353
 
 # Lint, CI tests and the docs build run in containers, so the host needs only

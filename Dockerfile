@@ -10,7 +10,7 @@
 # NOTE on hardening: the base sets `aicode` (UID 1000) as its runtime user via
 # `setpriv` inside `aicodebox-entrypoint`. This Dockerfile switches to root
 # only for the install steps below; runtime drops back to aicode automatically.
-ARG BASE_IMAGE=psyb0t/aicodebox:v0.18.4@sha256:4962442c598356a0e570ea16d6ab22af83a5c4fb874165665010b83b256b00e9
+ARG BASE_IMAGE=psyb0t/aicodebox:v0.19.0@sha256:49730df3d6b50a67105dace2a0defb6bf4fa8557212589bbf369b2ed33f38580
 FROM ${BASE_IMAGE}
 
 # MCP Registry ownership verification label.
